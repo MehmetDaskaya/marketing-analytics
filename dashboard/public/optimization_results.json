@@ -1,0 +1,555 @@
+{
+    "metrics": {
+        "total_skus_analyzed": 4251,
+        "historical_daily_revenue": 166662.3223153147,
+        "projected_daily_revenue": 1781345.2531441078,
+        "revenue_lift_percentage": 968.8350122554479,
+        "rmse": 129.08166473932306,
+        "mae": 18.986820220947266,
+        "r2": -0.7189837694168091
+    },
+    "feature_importance": [
+        {
+            "feature": "day_of_year",
+            "importance": 0.2808229327201843
+        },
+        {
+            "feature": "month",
+            "importance": 0.1924968957901001
+        },
+        {
+            "feature": "competitor_price",
+            "importance": 0.15806521475315094
+        },
+        {
+            "feature": "selling_price",
+            "importance": 0.09112206846475601
+        },
+        {
+            "feature": "7_day_rolling",
+            "importance": 0.0789768248796463
+        },
+        {
+            "feature": "day_of_week",
+            "importance": 0.07822612673044205
+        },
+        {
+            "feature": "30_day_rolling",
+            "importance": 0.06606622040271759
+        },
+        {
+            "feature": "price_ratio",
+            "importance": 0.05422370880842209
+        },
+        {
+            "feature": "weekend_flag",
+            "importance": 0.0
+        },
+        {
+            "feature": "log_price",
+            "importance": 0.0
+        }
+    ],
+    "top_recommendations": [
+        {
+            "sku": "85160A",
+            "category": 197,
+            "historical_price": 1.25,
+            "optimal_price": 194.3499912170984,
+            "historical_revenue": 22.5,
+            "projected_revenue": 36815.10057932488,
+            "cost_floor": 3.083241379310345,
+            "competitor_price": 169.0
+        },
+        {
+            "sku": 22470,
+            "category": 57,
+            "historical_price": 3.3200000000000003,
+            "optimal_price": 431.24998892382837,
+            "historical_revenue": 109.56,
+            "projected_revenue": 24881.171970284264,
+            "cost_floor": 1.9553296350810672,
+            "competitor_price": 375.0
+        },
+        {
+            "sku": 20719,
+            "category": 54,
+            "historical_price": 1.255,
+            "optimal_price": 565.7999843350617,
+            "historical_revenue": 6.2749999999999995,
+            "projected_revenue": 20997.053599576357,
+            "cost_floor": 0.6464772921108742,
+            "competitor_price": 492.0
+        },
+        {
+            "sku": 22197,
+            "category": 195,
+            "historical_price": 1.1766666666666665,
+            "optimal_price": 134.71098948356328,
+            "historical_revenue": 305.9333333333333,
+            "projected_revenue": 17932.45287724924,
+            "cost_floor": 0.604947098449084,
+            "competitor_price": 117.14
+        },
+        {
+            "sku": "AMAZONFEE",
+            "category": 181,
+            "historical_price": 13541.33,
+            "optimal_price": 6075.411826929729,
+            "historical_revenue": 13541.33,
+            "projected_revenue": 30103.772327257757,
+            "cost_floor": 6074.412,
+            "competitor_price": 14.99
+        },
+        {
+            "sku": 22507,
+            "category": 54,
+            "historical_price": 11.02,
+            "optimal_price": 565.799984469587,
+            "historical_revenue": 11.02,
+            "projected_revenue": 13926.990582231772,
+            "cost_floor": 3.42217157816006,
+            "competitor_price": 492.0
+        },
+        {
+            "sku": 20724,
+            "category": 188,
+            "historical_price": 1.3439999999999999,
+            "optimal_price": 277.7134865707746,
+            "historical_revenue": 21.503999999999998,
+            "projected_revenue": 12680.283340015045,
+            "cost_floor": 0.6250829199735448,
+            "competitor_price": 241.49
+        },
+        {
+            "sku": "17013B",
+            "category": 193,
+            "historical_price": 0.42,
+            "optimal_price": 212.1462399240155,
+            "historical_revenue": 52.5,
+            "projected_revenue": 11294.583623719507,
+            "cost_floor": 1.024,
+            "competitor_price": 184.475
+        },
+        {
+            "sku": 22662,
+            "category": 54,
+            "historical_price": 4.21,
+            "optimal_price": 565.7999843601012,
+            "historical_revenue": 8.42,
+            "projected_revenue": 10650.455613039245,
+            "cost_floor": 1.1631228824273072,
+            "competitor_price": 492.0
+        },
+        {
+            "sku": 21080,
+            "category": 103,
+            "historical_price": 0.985,
+            "optimal_price": 223.89348917724985,
+            "historical_revenue": 28.565,
+            "projected_revenue": 10303.265024909033,
+            "cost_floor": 0.5851097099567099,
+            "competitor_price": 194.69
+        },
+        {
+            "sku": 16033,
+            "category": 124,
+            "historical_price": 0.12,
+            "optimal_price": 75.88849483874647,
+            "historical_revenue": 14.399999999999999,
+            "projected_revenue": 9695.676957011734,
+            "cost_floor": 0.06985714285714285,
+            "competitor_price": 65.99
+        },
+        {
+            "sku": "72801G",
+            "category": 54,
+            "historical_price": 1.25,
+            "optimal_price": 565.7999843434794,
+            "historical_revenue": 2.5,
+            "projected_revenue": 9482.323316253918,
+            "cost_floor": 0.8201632653061225,
+            "competitor_price": 492.0
+        },
+        {
+            "sku": "47591D",
+            "category": 57,
+            "historical_price": 1.95,
+            "optimal_price": 431.24998888984413,
+            "historical_revenue": 9.75,
+            "projected_revenue": 9485.73046326757,
+            "cost_floor": 1.2541243286788397,
+            "competitor_price": 375.0
+        },
+        {
+            "sku": 22707,
+            "category": 57,
+            "historical_price": 0.42,
+            "optimal_price": 431.24998884127575,
+            "historical_revenue": 10.5,
+            "projected_revenue": 9352.920027956483,
+            "cost_floor": 0.252,
+            "competitor_price": 375.0
+        },
+        {
+            "sku": 22596,
+            "category": 188,
+            "historical_price": 0.85,
+            "optimal_price": 277.7134865655314,
+            "historical_revenue": 0.85,
+            "projected_revenue": 8848.90371598142,
+            "cost_floor": 0.5168992647058823,
+            "competitor_price": 241.49
+        },
+        {
+            "sku": "72225C",
+            "category": 195,
+            "historical_price": 0.29,
+            "optimal_price": 134.7109894482633,
+            "historical_revenue": 6.959999999999999,
+            "projected_revenue": 8659.180098997505,
+            "cost_floor": 0.1548,
+            "competitor_price": 117.14
+        },
+        {
+            "sku": 22379,
+            "category": 103,
+            "historical_price": 2.8033333333333332,
+            "optimal_price": 223.89348922632905,
+            "historical_revenue": 14.016666666666666,
+            "projected_revenue": 8308.772930430927,
+            "cost_floor": 1.5977731119791665,
+            "competitor_price": 194.69
+        },
+        {
+            "sku": 85217,
+            "category": 57,
+            "historical_price": 0.65,
+            "optimal_price": 431.2499888820294,
+            "historical_revenue": 9.75,
+            "projected_revenue": 8213.349369018037,
+            "cost_floor": 1.0928803418803419,
+            "competitor_price": 375.0
+        },
+        {
+            "sku": 20677,
+            "category": 54,
+            "historical_price": 2.51,
+            "optimal_price": 565.7999843485518,
+            "historical_revenue": 2.51,
+            "projected_revenue": 7727.3039007758425,
+            "cost_floor": 0.9248220264317181,
+            "competitor_price": 492.0
+        },
+        {
+            "sku": 84879,
+            "category": 66,
+            "historical_price": 1.69,
+            "optimal_price": 55.7404930897542,
+            "historical_revenue": 202.79999999999998,
+            "projected_revenue": 7439.259265051366,
+            "cost_floor": 1.2794984948080992,
+            "competitor_price": 48.47
+        },
+        {
+            "sku": 85218,
+            "category": 57,
+            "historical_price": 0.3,
+            "optimal_price": 431.24998885450674,
+            "historical_revenue": 590.4,
+            "projected_revenue": 7460.863015947562,
+            "cost_floor": 0.525,
+            "competitor_price": 375.0
+        },
+        {
+            "sku": 84838,
+            "category": 54,
+            "historical_price": 6.0,
+            "optimal_price": 565.7999845266711,
+            "historical_revenue": 270.0,
+            "projected_revenue": 7121.033670994014,
+            "cost_floor": 4.6,
+            "competitor_price": 492.0
+        },
+        {
+            "sku": "85160B",
+            "category": 66,
+            "historical_price": 1.25,
+            "optimal_price": 55.74049322616621,
+            "historical_revenue": 7.5,
+            "projected_revenue": 6413.293059338757,
+            "cost_floor": 2.3545882352941176,
+            "competitor_price": 48.47
+        },
+        {
+            "sku": 22531,
+            "category": 188,
+            "historical_price": 0.85,
+            "optimal_price": 277.7134865549685,
+            "historical_revenue": 0.85,
+            "projected_revenue": 6160.890275939116,
+            "cost_floor": 0.29895230769230763,
+            "competitor_price": 241.49
+        },
+        {
+            "sku": "37482B",
+            "category": 189,
+            "historical_price": 2.55,
+            "optimal_price": 74.14049542086711,
+            "historical_revenue": 2.55,
+            "projected_revenue": 6090.145173808361,
+            "cost_floor": 3.1140000000000003,
+            "competitor_price": 64.47
+        },
+        {
+            "sku": 20800,
+            "category": 195,
+            "historical_price": 5.06,
+            "optimal_price": 134.7109896063556,
+            "historical_revenue": 30.36,
+            "projected_revenue": 6088.129524921348,
+            "cost_floor": 2.1708,
+            "competitor_price": 117.14
+        },
+        {
+            "sku": "84601A",
+            "category": 57,
+            "historical_price": 2.95,
+            "optimal_price": 431.2499889358609,
+            "historical_revenue": 35.400000000000006,
+            "projected_revenue": 6006.678707272423,
+            "cost_floor": 2.2036,
+            "competitor_price": 375.0
+        },
+        {
+            "sku": 22960,
+            "category": 195,
+            "historical_price": 4.87,
+            "optimal_price": 134.7109896624339,
+            "historical_revenue": 155.84,
+            "projected_revenue": 6024.966792957235,
+            "cost_floor": 2.8859126328217237,
+            "competitor_price": 117.14
+        },
+        {
+            "sku": 47469,
+            "category": 197,
+            "historical_price": 0.65,
+            "optimal_price": 194.34999100454493,
+            "historical_revenue": 3.9000000000000004,
+            "projected_revenue": 5825.940945290283,
+            "cost_floor": 0.37274999999999997,
+            "competitor_price": 169.0
+        },
+        {
+            "sku": 22080,
+            "category": 54,
+            "historical_price": 1.65,
+            "optimal_price": 565.7999843581612,
+            "historical_revenue": 16.5,
+            "projected_revenue": 5761.449290451616,
+            "cost_floor": 1.1230932692307691,
+            "competitor_price": 492.0
+        },
+        {
+            "sku": "85018D",
+            "category": 54,
+            "historical_price": 2.55,
+            "optimal_price": 565.799984369873,
+            "historical_revenue": 20.4,
+            "projected_revenue": 5349.08303246932,
+            "cost_floor": 1.364744680851064,
+            "competitor_price": 492.0
+        },
+        {
+            "sku": "17129D",
+            "category": 103,
+            "historical_price": 0.85,
+            "optimal_price": 223.89348918455957,
+            "historical_revenue": 5.1,
+            "projected_revenue": 5116.798192923852,
+            "cost_floor": 0.7359333333333333,
+            "competitor_price": 194.69
+        },
+        {
+            "sku": 21086,
+            "category": 195,
+            "historical_price": 1.155,
+            "optimal_price": 134.71098947466285,
+            "historical_revenue": 15.015,
+            "projected_revenue": 4950.813346703768,
+            "cost_floor": 0.4914486071428571,
+            "competitor_price": 117.14
+        },
+        {
+            "sku": 22155,
+            "category": 56,
+            "historical_price": 0.85,
+            "optimal_price": 148.34999392713604,
+            "historical_revenue": 0.85,
+            "projected_revenue": 4776.108202350253,
+            "cost_floor": 0.3423519230769231,
+            "competitor_price": 129.0
+        },
+        {
+            "sku": "17084R",
+            "category": 79,
+            "historical_price": 0.16,
+            "optimal_price": 45.942494607553456,
+            "historical_revenue": 230.4,
+            "projected_revenue": 4898.716280773761,
+            "cost_floor": 0.12138461538461537,
+            "competitor_price": 39.95
+        },
+        {
+            "sku": 22963,
+            "category": 104,
+            "historical_price": 1.1199999999999999,
+            "optimal_price": 101.70599207316229,
+            "historical_revenue": 21.279999999999998,
+            "projected_revenue": 4678.246728599249,
+            "cost_floor": 0.6226250000000001,
+            "competitor_price": 88.44
+        },
+        {
+            "sku": 16014,
+            "category": 239,
+            "historical_price": 0.42,
+            "optimal_price": 42.480995289870776,
+            "historical_revenue": 0.42,
+            "projected_revenue": 4549.009279825938,
+            "cost_floor": 0.2334285714285714,
+            "competitor_price": 36.94
+        },
+        {
+            "sku": 84077,
+            "category": 78,
+            "historical_price": 0.36,
+            "optimal_price": 45.988494603268016,
+            "historical_revenue": 18.72,
+            "projected_revenue": 4359.608730661587,
+            "cost_floor": 0.14318760330578512,
+            "competitor_price": 39.99
+        },
+        {
+            "sku": 21082,
+            "category": 209,
+            "historical_price": 2.51,
+            "optimal_price": 32.18849351515012,
+            "historical_revenue": 2.51,
+            "projected_revenue": 4301.156011886236,
+            "cost_floor": 0.6017884615384615,
+            "competitor_price": 27.99
+        },
+        {
+            "sku": 16053,
+            "category": 4,
+            "historical_price": 0.21,
+            "optimal_price": 25.288495342581637,
+            "historical_revenue": 10.5,
+            "projected_revenue": 3961.2767161857464,
+            "cost_floor": 0.10439999999999999,
+            "competitor_price": 21.99
+        },
+        {
+            "sku": 22534,
+            "category": 237,
+            "historical_price": 0.85,
+            "optimal_price": 106.21399169395605,
+            "historical_revenue": 0.85,
+            "projected_revenue": 3941.641814012953,
+            "cost_floor": 0.2949706445993031,
+            "competitor_price": 92.36
+        },
+        {
+            "sku": 22599,
+            "category": 103,
+            "historical_price": 1.66,
+            "optimal_price": 223.89348917491475,
+            "historical_revenue": 1.66,
+            "projected_revenue": 3701.7995232607104,
+            "cost_floor": 0.5369285714285714,
+            "competitor_price": 194.69
+        },
+        {
+            "sku": 84598,
+            "category": 255,
+            "historical_price": 0.43,
+            "optimal_price": 34.48849296376199,
+            "historical_revenue": 1.29,
+            "projected_revenue": 3631.3102958141135,
+            "cost_floor": 0.2160612244897959,
+            "competitor_price": 29.99
+        },
+        {
+            "sku": 84568,
+            "category": 240,
+            "historical_price": 0.43,
+            "optimal_price": 39.0597459377249,
+            "historical_revenue": 4.3,
+            "projected_revenue": 3544.771774589571,
+            "cost_floor": 0.21494957983193277,
+            "competitor_price": 33.965
+        },
+        {
+            "sku": "35824B",
+            "category": 185,
+            "historical_price": 0.38,
+            "optimal_price": 64.38849189203007,
+            "historical_revenue": 22.42,
+            "projected_revenue": 3556.8282601130136,
+            "cost_floor": 0.488,
+            "competitor_price": 55.99
+        },
+        {
+            "sku": 17003,
+            "category": 263,
+            "historical_price": 0.32,
+            "optimal_price": 31.049993655181016,
+            "historical_revenue": 12.48,
+            "projected_revenue": 3536.817003796329,
+            "cost_floor": 0.1453575163398693,
+            "competitor_price": 27.0
+        },
+        {
+            "sku": 21500,
+            "category": 189,
+            "historical_price": 0.42,
+            "optimal_price": 74.14049505742139,
+            "historical_revenue": 21.0,
+            "projected_revenue": 3495.16700988207,
+            "cost_floor": 0.24961297297297294,
+            "competitor_price": 64.47
+        },
+        {
+            "sku": "84805B",
+            "category": 18,
+            "historical_price": 3.75,
+            "optimal_price": 75.29624509799146,
+            "historical_revenue": 45.0,
+            "projected_revenue": 3513.16653036811,
+            "cost_floor": 1.5899999999999999,
+            "competitor_price": 65.475
+        },
+        {
+            "sku": 21704,
+            "category": 113,
+            "historical_price": 1.66,
+            "optimal_price": 70.14999554654312,
+            "historical_revenue": 3.32,
+            "projected_revenue": 3338.387186973754,
+            "cost_floor": 0.5804547368421052,
+            "competitor_price": 61.0
+        },
+        {
+            "sku": 22049,
+            "category": 108,
+            "historical_price": 0.42,
+            "optimal_price": 78.18849459741455,
+            "historical_revenue": 21.0,
+            "projected_revenue": 3320.8793173151375,
+            "cost_floor": 0.1990098039215686,
+            "competitor_price": 67.99
+        }
+    ]
+}
